@@ -647,3 +647,10 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/ad
 ### Deployment
 
 This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
+
+### Nested layer parameters
+
+For a layer parameter with `key_params`, the value is an object containing
+each child key. Each child uses its own default or, for a
+`GATSBY_APP_MAP` environment key, its own environment variable.
+An explicit layer parameter still overrides the whole object.

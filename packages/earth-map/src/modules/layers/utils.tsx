@@ -29,9 +29,10 @@ export const getParams = (config = [], params = {}) => {
     if (v.key_params) {
       value = v.key_params.reduce((acc_2, v_2) => {
         const key2 = v_2.key;
-        const value2 = key2.includes('GATSBY_APP_MAP') ? process.env[key] : v_2.default;
+        const value2 = key2.includes('GATSBY_APP_MAP') ? process.env[key2] : v_2.default;
 
         return {
+          ...acc_2,
           [key2]: value2,
         };
       }, {});
